@@ -1,0 +1,5 @@
+# passwords locais (o modelo está em .env.example)
+.env
+# ficheiros temporários do WordPress
+wp-content/upgrade/
+wp-content/cache/
